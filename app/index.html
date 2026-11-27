@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday deals, checked live</title>
+<meta name="description" content="Black Friday and Cyber Monday deals checked live on 27 November 2026, with sale price, usual price, discount and an honest read on whether each one is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="beacon" aria-hidden="true">◆</span>
+    <a href="#/">Bargain Beacon</a>
+    <span class="tagline">Black Friday deals, checked live</span>
+  </div>
+  <p class="standfirst">Every price below was read at its store on Friday 27 November 2026, the day itself. No invented listings, no inflated "was" prices — each deal carries its check time, its source, and an honest verdict on whether it is really a deal.</p>
+</header>
+<section class="controls" aria-label="Find a deal">
+  <label class="search">Search
+    <input id="q" type="search" placeholder="Try “Dyson”, “TV”, “AirPods”…" autocomplete="off">
+  </label>
+  <label>Category
+    <select id="category"><option value="">All categories</option></select>
+  </label>
+  <label>Store
+    <select id="store"><option value="">All stores</option></select>
+  </label>
+  <label>Discount
+    <select id="mindiscount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+  </label>
+  <label>Sort
+    <select id="sort">
+      <option value="pct">Biggest % off first</option>
+      <option value="saved">Most dollars saved</option>
+      <option value="price">Lowest price first</option>
+      <option value="az">Product A–Z</option>
+    </select>
+  </label>
+</section>
+<section class="stats" id="stats" aria-live="polite"></section>
+<main id="app"></main>
+<footer>
+  <p>Prices were checked on 27 November 2026 at the stores named on each deal. Prices move fast on Black Friday — always confirm the price at checkout before you pay. Links go to the store's own search for the product.</p>
+  <p>Deals come from Amazon, Walmart, Best Buy and Target sale pages and the deals roundups that verified them live: 9to5Mac, MacRumors, Popular Science, 9to5Toys, DealNews, svrdeals, 2ndshift.gg, Siliconera, Mama Cheaps and Passion for Savings.</p>
+</footer>
+</body>
+</html>
